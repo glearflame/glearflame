@@ -2,11 +2,22 @@
 
 Estudante do ensino médio, desenvolvedor de projetos pessoais e interessado em suporte técnico de TI, Linux e automação. Uso este perfil para documentar projetos, testes e ferramentas que desenvolvo e estudo.
 
-## Projetos em destaque
+## Projeto em destaque: [topdirs](https://github.com/glearflame/topdirs)
+
+Utilitário de terminal para identificar as maiores pastas do Linux. Usa Bash e GNU coreutils, ordenação numérica, tratamento de nomes com caracteres especiais e saída JSON opcional. A documentação inclui instalação, exemplos verificáveis e limitações.
+
+```bash
+topdirs /home -n 10
+topdirs /var -d 3 --no-nested
+topdirs /home --json
+```
+
+[Ver README em português](https://github.com/glearflame/topdirs/blob/main/README.pt-BR.md) · [Read in English](https://github.com/glearflame/topdirs)
+
+## Outros projetos
 
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
-| [topdirs](https://github.com/glearflame/topdirs) | Identifica as maiores pastas do sistema e compara o uso de disco com `df`. | Bash, Linux |
 | [PriceRadarBR](https://github.com/glearflame/PriceRadarBR) | Comparador de preços com histórico, favoritos e exportação de dados. | Python, CustomTkinter |
 | [bot-de-vendas-](https://github.com/glearflame/bot-de-vendas-) | Bot para Discord com carrinho, pedidos e chamados de suporte. | Node.js, SQLite |
 | [despertador](https://github.com/glearflame/despertador) | Alarme, relógio mundial e cronômetro para Linux, com interface gráfica e CLI. | Python, Tkinter |
